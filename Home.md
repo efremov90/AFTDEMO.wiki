@@ -3,7 +3,7 @@
 2. DemoMainException, Calculator
 3. DemoArrayAndCycle, DemoSorte
 4. DemoString
-5. GenderType, DemoEnum
+5. DemoEnum, GenderType
 6. DemoOOP, Person
 7. DemoMyCollection
 8. DemoRegexp
