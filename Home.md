@@ -8,7 +8,7 @@
 7. DemoMyCollection
 8. DemoRegexp
 9. DemoLyambda
-10. DemoArrayList
+10. DemoArrayList, DemoLinkedList
 11. DemoComparator
 12. DemoIterator
 13. DemoDataBase
