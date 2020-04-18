@@ -11,4 +11,6 @@
 10. DemoArrayList, DemoLinkedList
 11. DemoComparator
 12. DemoIterator
-13. DemoDataBase
+13. DemoHashMap, DemoHashSet
+14. DemoStreamAPI
+15. DemoDataBase
